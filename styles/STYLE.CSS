@@ -1,0 +1,12 @@
+@import url("colors.css");
+.cont{
+    display: flex;
+}
+.box{
+    border: 5px solid var( --secondary-color)  ;
+    width: 300px;
+    box-shadow: 8px 9px 6px 1px var(--secondary-color);
+    background-color:var(--primary-color) ;
+    height: 300px;
+    margin: 20px;
+}
